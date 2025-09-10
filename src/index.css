@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* App.css */
+html {
+  scroll-padding-top: 80px; /* navbar magassága + kis extra */
+  scroll-behavior: smooth;  /* szép gördülés animáció */
+}
