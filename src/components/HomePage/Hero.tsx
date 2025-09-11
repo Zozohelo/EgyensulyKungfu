@@ -50,7 +50,7 @@ const Hero = () => {
           transition={{ duration: 1, delay: 0.8, ease: "easeOut" }}
         >
           <motion.img
-            src="../../../public/images/logo.png"
+            src="/images/logo.png"
             className="w-70 h-70"
             alt="Egyensúly Klub Logo"
             animate={{ scale: [1, 1.05, 1] }}
